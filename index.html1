@@ -1,11 +1,35 @@
+
 <!DOCTYPE html>
 <html>
 <head>
     <meta charset="utf-8">
     <title>Anton Valverde</title>
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            text-align: center;
+            font-family: "Times New Roman", serif;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        a {
+            font-size: 24px;
+        }
+    </style>
 </head>
 <body>
     <h1>-1 to 0</h1>
-    <p><a href="mailto:antonvlvrd@gmail.com">antonvlvrd@gmail.com</a></p>
+    <a href="mailto:antonvlvrd@gmail.com">antonvlvrd@gmail.com</a>
 </body>
 </html>
